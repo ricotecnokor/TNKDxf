@@ -127,7 +127,7 @@ namespace ConsoleTNKDxf
                 linhaRef = criarLinhaDados();
             }
 
-            anexarXData(ref linhaRef, xdata);
+            linhaRef.XData.Add(xdata);
             _bytesLinhaAtual += tamanho;
         }
 
